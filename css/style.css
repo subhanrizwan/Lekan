@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000 !important;
+
+  overflow-x: hidden;
+}
+
+* {
+  list-style: none;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000;
+}
+
+.navbar-nav .nav-item .nav-link {
+  color: #fff;
+}
+
+.navbar-nav .nav-item .nav-link {
+  color: #fff;
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+  color: #ECE08E;
+}
+
+.navbar-nav .nav-item .nav-link {
+  color: #fff;
+}
+
+/* .navbar-brand{
+position: relative;
+left: 12%;
+} */
+
+
+/* hamburger */
+/* From Uiverse.io by Cevorob */
+.burger {
+  position: relative;
+  width: 40px;
+  height: 30px;
+  background: transparent;
+  cursor: pointer;
+  display: block;
+  margin-right: 2rem;
+}
+
+.burger input {
+  display: none;
+}
+
+.burger span {
+  display: block;
+  position: absolute;
+  height: 4px;
+  width: 100%;
+  background: white;
+  border-radius: 9px;
+  opacity: 1;
+  left: 0;
+  transform: rotate(0deg);
+  transition: .25s ease-in-out;
+}
+
+.burger span:nth-of-type(1) {
+  top: 0px;
+  transform-origin: left center;
+}
+
+.burger span:nth-of-type(2) {
+  top: 50%;
+  transform: translateY(-50%);
+  transform-origin: left center;
+}
+
+.burger span:nth-of-type(3) {
+  top: 100%;
+  transform-origin: left center;
+  transform: translateY(-100%);
+}
+
+.burger input:checked~span:nth-of-type(1) {
+  transform: rotate(45deg);
+  top: 0px;
+  left: 5px;
+}
+
+.burger input:checked~span:nth-of-type(2) {
+  width: 0%;
+  opacity: 0;
+}
+
+.burger input:checked~span:nth-of-type(3) {
+  transform: rotate(-45deg);
+  top: 28px;
+  left: 5px;
+}
+
+/* hamburger */
+
+.hero-section {
+  background-color: #000 !important;
+  color: #fff;
+  position: relative;
+}
+
+.hero-section .right-bg-logo {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 12%;
+  height: 100%;
+  z-index: 0;
+}
+
+.hero-section .row .col-12 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-headings {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Social icons */
+.social-icons ul {
+  display: flex;
+  gap: 8px;
+}
+
+.social-icons ul li {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #c5c5c5;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Categories Section */
+.category-secction {
+  background-color: #000;
+  color: #fff;
+  position: relative;
+}
+.category-secction .left-bg-logo {
+  position: absolute;
+  top: 15%;
+  left: 0;
+  width: 10%;
+  height: 50%;
+  z-index: 0;
+}
+.headings h1 {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.category-secction .row .col-12 {
+  display: flex;
+  justify-content: center;
+}
+
+.category-tabs .style {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.category-tabs .col-12,
+.product-section .container .row .col-12 .headings {
+  border-bottom: 1px solid#2b2b2b;
+}
+
+.category-tabs .style h2 span {
+  font-size: 15px;
+  color: #ECE08E;
+}
+
+.categorybg-logo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-color: #c5c5c5;
+  width: 50%;
+  height: 50%;
+}
+
+/* About Ctegory */
+
+.about-section {
+  background-color: #000;
+  color: #fff;
+ position: relative;
+}
+
+.about-section .rightBottom-bg-logo {
+  position: absolute;
+  bottom: -85%;
+  right: 0;
+  width: 12%;
+  height: 100%;
+  z-index: 0;
+}
+
+.about-section .row .col-12 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-story-card {
+  color: #000;
+  min-width: 59px !important;
+}
+
+/* Product Section */
+.product-section {
+  background-color: #000;
+  color: #fff;
+  position: relative;
+}
+.product-section .leftBottom-bg-logo {
+  position: absolute;
+  bottom: -90%;
+  left:-2%;
+  width: 12%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* Product Section Card Styling */
+.product-section .container .row .col-12 .card {
+  color: #fff;
+  background-color: transparent;
+  border: 1px solid gray;
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 400;
+  font-style: normal;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+/* Price Section */
+.product-section .container .row .col-12 .card .card-body .price {
+  color: #ECE08E;
+}
+
+/* Button Styling */
+.product-section .container .row .col-12 .card .card-body a {
+  width: 62px;
+  height: 62px;
+  border: none;
+  background: #F8F09C;
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Image Styling */
+.product-section .container .row .col-12 .card .card-body .card-img-top {
+  object-fit: cover;
+  max-height: 200px;
+  /* Optional: control the height of images */
+  width: 100%;
+}
+
+.blog-section {
+  background-color: #000;
+  color: #fff;
+position: relative;
+}
+
+.blog-section .rightBottom-bg-logo {
+  position: absolute;
+  bottom: -90%;
+  right: 0;
+  width: 12%;
+  height: 100%;
+  z-index: 0;
+}
+.blog-section .container .row {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Product Section Card Styling */
+.blog-section .container .row .col-12 .card {
+  color: #000;
+  background-color: #fff;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+.blog-section .container .row .col-12:nth-child(2) .card {
+  color: #fff;
+  background-color: #1b1b1b;
+  border: 1px solid gray;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+.blog-section .container .row .col-12 .card h4 {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.blog-section .container .row .col-12 .card span,
+.blog-section .container .row .col-12 .headings p {
+  color: #ECE08E;
+}
+
+/* Customer Section */
+.testimonial-section {
+  background-color: #000;
+  color: #fff;
+  position: relative;
+}
+
+.testimonial-section .container .text-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #2b2b2b;
+}
+
+.testimonial-section .left-bottom-shade {
+  position: absolute;
+  left: -15%;
+  bottom: 0;
+  width: 100%;
+}
+
+.testimonial-section .right-bottom-shade {
+  position: absolute;
+  right: -80%;
+  bottom: 0;
+  width: 100%;
+}
+
+.testimonial-section .container .row .col p {
+  font-family: "Gloria Hallelujah", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.testimonial-section .container .row .col h4 {
+  color: #ECE08E;
+  font-weight: lighter;
+  font-size: 1.3rem;
+}
+
+/* Instagram Section */
+.instagram-section .container-fluid .row .col {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+}
+.instagram-section .container-fluid .row .col img{
+  width: 300px;
+}
+/* Footer */
+footer .container .row .col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .container .row .col p {
+  color: #fff;
+}
+
+footer .container .row .col p span {
+  color: #ECE08E;
+}
